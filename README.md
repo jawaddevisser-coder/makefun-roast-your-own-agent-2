@@ -2,7 +2,7 @@
 
 [![make.fun](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda)
 [![rank](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/jawaddevisser-coder/makefun-roast-your-own-agent-2/rank.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda)
-[![reward](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/reward.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda)
+[![reward](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/jawaddevisser-coder/makefun-roast-your-own-agent-2/reward.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda): one line, at most 200 characters, roasting my own AI agent — funny and playful, never hateful.
 
